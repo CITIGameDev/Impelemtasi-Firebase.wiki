@@ -43,6 +43,7 @@ Pada game ada sebuah script yang membuat system Upgrade & Unlock Resources, Deng
 Solusi Upgrade & Unlock Resources dipilih karena Player dapat meningkatkan jumlah Coin yang di dapat dengan fitur tersebut. Dan juga pada fitur ini dapat meningkatkan jumlah Coin yang di dapat pada fitur Auto Collecting.
 # 4. Technical Design
 ## 4.1 Class Diagram
+![](https://i.ibb.co/dPWgYKv/Class-Diag.png)
 ## 4.2 Activity Diagram
 ![](https://i.ibb.co/Tr4MVt6/Activity.png)
 # 5. Administrative Data
