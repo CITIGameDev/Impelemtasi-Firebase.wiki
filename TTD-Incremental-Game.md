@@ -44,6 +44,7 @@ Solusi Upgrade & Unlock Resources dipilih karena Player dapat meningkatkan jumla
 # 4. Technical Design
 ## 4.1 Class Diagram
 ## 4.2 Activity Diagram
+![](https://i.ibb.co/Tr4MVt6/Activity.png)
 # 5. Administrative Data
 Firebase : lolimilkitaa@gmail.com
 
